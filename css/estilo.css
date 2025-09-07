@@ -1,3 +1,4 @@
+/* Contenido CSS completo */
 body {
   font-family: Arial, sans-serif;
   padding: 2rem;
@@ -13,7 +14,6 @@ h1 {
   color: #222;
 }
 
-/* Botones en línea y centrados */
 button {
   padding: 8px 14px;
   margin: 0 8px 15px 0;
@@ -64,7 +64,6 @@ th {
   color: #555;
 }
 
-/* Filas alternadas para mejor lectura */
 tbody tr:nth-child(odd) {
   background-color: #fafafa;
 }
@@ -72,7 +71,6 @@ tbody tr:nth-child(even) {
   background-color: white;
 }
 
-/* Modal */
 .modal {
   display: none;
   position: fixed;
@@ -84,6 +82,7 @@ tbody tr:nth-child(even) {
   align-items: center;
   z-index: 1000;
 }
+
 .modal-content {
   background: white;
   padding: 2rem;
@@ -93,6 +92,7 @@ tbody tr:nth-child(even) {
   position: relative;
   box-shadow: 0 4px 20px rgba(0,0,0,0.2);
 }
+
 .modal-content h2 {
   margin-top: 0;
   margin-bottom: 1rem;
@@ -100,6 +100,7 @@ tbody tr:nth-child(even) {
   font-weight: 700;
   color: #222;
 }
+
 .modal-content input {
   width: 100%;
   padding: 0.6rem;
@@ -110,13 +111,16 @@ tbody tr:nth-child(even) {
   border-radius: 4px;
   transition: border-color 0.3s ease;
 }
+
 .modal-content input:focus {
   border-color: #007bff;
   outline: none;
 }
+
 .modal-actions {
   text-align: right;
 }
+
 .close-modal {
   position: absolute;
   top: 10px;
@@ -127,6 +131,7 @@ tbody tr:nth-child(even) {
   color: #888;
   transition: color 0.3s ease;
 }
+
 .close-modal:hover {
   color: #000;
 }

@@ -215,7 +215,7 @@ async function guardarPaciente() {
   const correo = document.getElementById('correo-paciente').value;
   const direccion = document.getElementById('direccion-paciente').value;
 
-  const datos = { documento, nombres: nombre, telefono, correo, direccion };
+  const datos = {t1: documento, t2: nombre, t3: telefono, t4: correo, t5: direccion };
 
   try {
     if (modo === 'crear-paciente') {
